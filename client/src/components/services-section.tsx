@@ -1,3 +1,5 @@
+import tireIcon from '@assets/image_1755752681627.png';
+
 export function ServicesSection() {
   const specializedServices = [
     {
@@ -6,7 +8,7 @@ export function ServicesSection() {
       description: 'Complete brake repair and maintenance including pads, rotors, and fluid replacement.'
     },
     {
-      icon: 'fas fa-tire',
+      icon: 'custom-tire',
       title: 'Tire Services',
       description: 'Tire installation, balancing, rotation, and alignment services.'
     },
@@ -75,7 +77,11 @@ export function ServicesSection() {
                 data-testid={`specialized-service-${index}`}
               >
                 <div className="text-automotive-orange text-3xl mb-4">
-                  <i className={service.icon}></i>
+                  {service.icon === 'custom-tire' ? (
+                    <img src={tireIcon} alt="Tire icon" className="w-8 h-8" />
+                  ) : (
+                    <i className={service.icon}></i>
+                  )}
                 </div>
                 <h4 className="text-lg font-semibold text-automotive-blue mb-2" data-testid={`specialized-service-title-${index}`}>
                   {service.title}
