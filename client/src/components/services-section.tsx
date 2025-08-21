@@ -1,4 +1,5 @@
 import tireIcon from '@assets/image_1755752681627.png';
+import exhaustIcon from '@assets/image_1755752782092.png';
 
 export function ServicesSection() {
   const specializedServices = [
@@ -36,7 +37,7 @@ export function ServicesSection() {
       description: 'Complete engine diagnostics and repair services.'
     },
     {
-      icon: 'fas fa-smoking',
+      icon: 'custom-exhaust',
       title: 'Exhaust Repair',
       description: 'Exhaust system inspection, repair, and replacement.'
     },
@@ -79,6 +80,8 @@ export function ServicesSection() {
                 <div className="text-automotive-orange text-3xl mb-4">
                   {service.icon === 'custom-tire' ? (
                     <img src={tireIcon} alt="Tire icon" className="w-8 h-8" />
+                  ) : service.icon === 'custom-exhaust' ? (
+                    <img src={exhaustIcon} alt="Exhaust icon" className="w-8 h-8" />
                   ) : (
                     <i className={service.icon}></i>
                   )}
@@ -107,7 +110,13 @@ export function ServicesSection() {
                 data-testid={`general-service-${index}`}
               >
                 <div className="text-automotive-orange text-3xl mb-4">
-                  <i className={service.icon}></i>
+                  {service.icon === 'custom-tire' ? (
+                    <img src={tireIcon} alt="Tire icon" className="w-8 h-8" />
+                  ) : service.icon === 'custom-exhaust' ? (
+                    <img src={exhaustIcon} alt="Exhaust icon" className="w-8 h-8" />
+                  ) : (
+                    <i className={service.icon}></i>
+                  )}
                 </div>
                 <h4 className="text-lg font-semibold text-automotive-blue mb-2" data-testid={`general-service-title-${index}`}>
                   {service.title}
