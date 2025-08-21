@@ -1,7 +1,7 @@
 export function ServicesSection() {
   const specializedServices = [
     {
-      icon: 'fas fa-brake-disc',
+      icon: 'fas fa-stop-circle',
       title: 'Brake Services',
       description: 'Complete brake repair and maintenance including pads, rotors, and fluid replacement.'
     },
@@ -29,12 +29,12 @@ export function ServicesSection() {
       description: 'Quick and professional oil changes with quality filters.'
     },
     {
-      icon: 'fas fa-cog',
+      icon: 'fas fa-car',
       title: 'Engine Repair',
       description: 'Complete engine diagnostics and repair services.'
     },
     {
-      icon: 'fas fa-pipe-smoking',
+      icon: 'fas fa-smoking',
       title: 'Exhaust Repair',
       description: 'Exhaust system inspection, repair, and replacement.'
     },
