@@ -32,10 +32,10 @@ export function AboutSection() {
               Welcome to H-Car Garage Inc
             </h3>
             <p className="text-gray-700 leading-relaxed" data-testid="about-description-1">
-              Thanks for visiting our website. At H-Car Garage Inc, we've been serving the San Diego community with professional automotive repair and maintenance services. Our experienced technicians are dedicated to keeping your vehicle running safely and efficiently.
+              H-Car Garage has exclusively specialized in Hondas and Acuras for over 25 years. From basic service to all aspects of repair and maintenance, we pride ourselves in doing only the best workmanship available.
             </p>
             <p className="text-gray-700 leading-relaxed" data-testid="about-description-2">
-              If you have any questions or need any service, please just give us a call. We're conveniently located in the heart of San Diego and pride ourselves on honest, reliable service at competitive prices.
+              Thanks for visiting our website. If you have any questions or need any service, please just give us a call. We're conveniently located in the heart of San Diego and pride ourselves on honest, reliable service at competitive prices.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {features.map((feature, index) => (
